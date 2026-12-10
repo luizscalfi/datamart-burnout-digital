@@ -2,7 +2,7 @@
 
 Data Mart para analisar o impacto do tempo de tela e do uso de dispositivos na exaustão e no risco de burnout de profissionais. Modelagem dimensional (Kimball, esquema estrela), ETL em Python com pandas e carga no Oracle em nuvem.
 
-Trabalho de Iniciação Científica apresentado no **26º CONIC-SEMESP (2026)**, categoria Concluído.
+Trabalho de Iniciação Científica **"Análise sobre saúde digital e produtividade no trabalho"**, apresentado no **26º CONIC-SEMESP** em 10/11/2026 (categoria Concluído, área de Tecnologia da Informação).
 
 ## Problema
 
@@ -90,5 +90,6 @@ python etl/carregar_oracle.py
 
 ## Autores
 
-<!-- TODO: completar com os autores e o título exatos do artigo do CONIC -->
-Luiz Carlos Scalfi Theodoro.
+Luiz Carlos Scalfi Theodoro e Diego Rafael de Oliveira. Orientação: Profa. Dra. Patricia Bellin Ribeiro.
+
+Faculdade de Tecnologia de Bauru (FATEC).
